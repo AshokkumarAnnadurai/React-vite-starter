@@ -1,1 +1,1 @@
-# React-vite-starter
+# elstar-ts
