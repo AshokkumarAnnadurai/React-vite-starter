@@ -150,23 +150,6 @@ const Home = () => {
                 <Card className="border border-gray-100 dark:border-gray-700 shadow-sm">
                     <div className="flex justify-between items-start">
                         <div>
-                            <span className="text-gray-500 text-xs font-semibold uppercase tracking-wider">Avg Order Value</span>
-                            <h3 className="text-2xl font-bold mt-1">${avgOrderValue}</h3>
-                        </div>
-                        <div className="p-3 bg-amber-50 dark:bg-amber-950/50 text-amber-600 rounded-xl">
-                            <HiOutlineTrendingUp className="text-xl" />
-                        </div>
-                    </div>
-                    <div className="mt-4 flex items-center text-xs text-red-500 font-semibold gap-1">
-                        <HiOutlineArrowDown className="text-sm" />
-                        <span>-2.3%</span>
-                        <span className="text-gray-400 font-normal ml-1">vs last month</span>
-                    </div>
-                </Card>
-
-                <Card className="border border-gray-100 dark:border-gray-700 shadow-sm">
-                    <div className="flex justify-between items-start">
-                        <div>
                             <span className="text-gray-500 text-xs font-semibold uppercase tracking-wider">Total Customers</span>
                             <h3 className="text-2xl font-bold mt-1">{uniqueCustomers + 24}</h3>
                         </div>
@@ -177,6 +160,23 @@ const Home = () => {
                     <div className="mt-4 flex items-center text-xs text-emerald-600 font-semibold gap-1">
                         <HiOutlineArrowUp className="text-sm" />
                         <span>+8.1%</span>
+                        <span className="text-gray-400 font-normal ml-1">vs last month</span>
+                    </div>
+                </Card>
+
+                <Card className="border border-gray-100 dark:border-gray-700 shadow-sm">
+                    <div className="flex justify-between items-start">
+                        <div>
+                            <span className="text-gray-500 text-xs font-semibold uppercase tracking-wider">Avg Order Value</span>
+                            <h3 className="text-2xl font-bold mt-1">${avgOrderValue}</h3>
+                        </div>
+                        <div className="p-3 bg-amber-50 dark:bg-amber-950/50 text-amber-600 rounded-xl">
+                            <HiOutlineTrendingUp className="text-xl" />
+                        </div>
+                    </div>
+                    <div className="mt-4 flex items-center text-xs text-red-500 font-semibold gap-1">
+                        <HiOutlineArrowDown className="text-sm" />
+                        <span>-2.3%</span>
                         <span className="text-gray-400 font-normal ml-1">vs last month</span>
                     </div>
                 </Card>
